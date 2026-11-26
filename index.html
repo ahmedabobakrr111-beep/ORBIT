@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBIT | Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">◉ ORBIT<span>.</span></div>
+        <div class="menu-label">WORKSPACE</div>
+
+        <nav>
+            <a class="active" href="#">▦ Dashboard</a>
+            <a href="#">▤ My Courses</a>
+            <a href="#">✓ Tasks</a>
+            <a href="#">▦ Schedule</a>
+            <a href="#">◷ Focus Timer</a>
+            <a href="#">▣ Study Materials</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student Account</strong>
+                    <small>University Student</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div class="breadcrumb">Workspace / <span>Dashboard</span></div>
+            <div class="top-right">
+                <span class="date">NOVEMBER 2026</span>
+                <div class="avatar small">S</div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+                <h1>Good evening, Student <span>✦</span></h1>
+                <p class="subtitle">Stay focused. Keep moving. Your future is built one day at a time.</p>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+        <section class="orbit-xp-card">
+    <div class="xp-profile">
+        <div class="xp-level-badge">
+            <span>LEVEL</span>
+            <strong id="orbitLevel">01</strong>
+        </div>
+
+        <div class="xp-user-info">
+            <span class="xp-label">YOUR PROGRESS</span>
+            <h2>Keep orbiting forward.</h2>
+            <p><span id="orbitXP">0</span> XP earned</p>
+        </div>
+
+        <div class="xp-streak">
+            <span>🔥</span>
+            <strong id="orbitStreak">0</strong>
+            <small>DAY STREAK</small>
+        </div>
+    </div>
+
+    <div class="xp-progress-area">
+        <div class="xp-progress-info">
+            <span id="orbitXPProgress">0 / 100 XP</span>
+            <span>Next Level</span>
+        </div>
+
+        <div class="xp-progress-track">
+            <div class="xp-progress-fill" id="orbitXPBar"></div>
+        </div>
+    </div>
+</section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>ACTIVE COURSES</span>
+                    <span class="stat-icon blue">▤</span>
+                </div>
+                <h2>06</h2>
+                <p>Your current semester</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>PENDING TASKS</span>
+                    <span class="stat-icon purple">✓</span>
+                </div>
+                <h2>04</h2>
+                <p>Tasks need your attention</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>STUDY HOURS</span>
+                    <span class="stat-icon cyan">◷</span>
+                </div>
+                <h2>12.5 <small>hrs</small></h2>
+                <p>Time invested this week</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>COMPLETION</span>
+                    <span class="stat-icon green">↗</span>
+                </div>
+                <h2>78<small>%</small></h2>
+                <p>Weekly productivity</p>
+            </div>
+
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel tasks-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Upcoming Tasks</h3>
+                        
+
+                        <p>Stay on top of your deadlines</p>
+                    <button class="add-task-btn" id="addTaskBtn">+ Add Task</button>
+                    <a href="#">View all →</a>
+
+                </div>
+
+                <div class="task">
+                    <div class="task-check"></div>
+                    <div class="task-info">
+                        <strong>Programming Assignment</strong>
+                        <span>Computer Science · Assignment 02</span>
+                    </div>
+                    <span class="priority high">HIGH</span>
+                </div>
+
+        <div class="task">
+            <div class="task-check"></div>
+            <div class="task-info">
+                <strong>Mathematics Revision</strong>
+                <span>Mathematics · Chapter 4</span>
+            </div>
+            <span class="priority medium">MEDIUM</span>
+        </div>
+
+        <div class="task">
+            <div class="task-check"></div>
+            <div class="task-info">
+                <strong>Prepare Presentation</strong>
+                <span>Communication Skills · Slides</span>
+            </div>
+            <span class="priority low">LOW</span>
+        </div>
+
+        <div class="task">
+            <div class="task-check"></div>
+            <div class="task-info">
+                <strong>Database Homework</strong>
+                <span>Database · SQL Questions</span>
+            </div>
+            <span class="priority high">HIGH</span>
+        </div>
+
+    </div>
+
+    <div class="panel schedule-panel">
+        <div class="panel-header">
+            <div>
+                <h3>Today's Schedule</h3>
+                <p>Your upcoming lectures</p>
+            </div>
+            <a href="#">View all →</a>
+        </div>
+
+        <div class="lecture">
+            <div class="lecture-time">
+                <strong>09:00</strong>
+                <span>AM</span>
+            </div>
+            <div class="lecture-detail blue-border">
+                <strong>Introduction to Programming</strong>
+                <span>Hall A2 · Lecture</span>
+            </div>
+        </div>
+
+        <div class="lecture">
+            <div class="lecture-time">
+                <strong>11:00</strong>
+                <span>AM</span>
+            </div>
+            <div class="lecture-detail purple-border">
+                <strong>Mathematics</strong>
+                <span>Hall B1 · Lecture</span>
+            </div>
+        </div>
+
+        <div class="lecture">
+            <div class="lecture-time">
+                <strong>01:00</strong>
+                <span>PM</span>
+            </div>
+            <div class="lecture-detail cyan-border">
+                <strong>Computer Fundamentals</strong>
+                <span>Lab 03 · Practical</span>
+            </div>
+        </div>
+    </div>
+
+    </section>
+
+    <section class="focus-card">
+        <div class="focus-text">
+            <span class="eyebrow">TIME TO FOCUS</span>
+            <h3>Small progress is still progress.</h3>
+            <p>Start a focus session and make today count.</p>
+        </div>
+        <button class="focus-btn">Start Focus Session ↗</button>
+    </section>
+
+    <footer>© 2026 ORBIT STUDENT HUB <span>BUILT FOR YOUR BETTER DAYS.</span></footer>
+
+    </main>
+</div>
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
